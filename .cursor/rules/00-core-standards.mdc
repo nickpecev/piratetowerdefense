@@ -1,0 +1,9 @@
+---
+description: Core standards for this project
+alwaysApply: true
+---
+- Use strict Luau typing (`--!strict`) in all new modules.
+- No magic numbers for balance values (yield amounts, luck weights, costs) —
+  pull them from a central Config module so tuning doesn't require hunting through logic.
+- Anything touching currency, inventory, or rewards is server-authoritative.
+  Never trust a client-reported hit, timer, or purchase result.

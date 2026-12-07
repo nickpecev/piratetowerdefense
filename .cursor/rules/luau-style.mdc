@@ -1,0 +1,9 @@
+---
+description: Luau module conventions
+globs: ["**/*.luau", "**/*.lua"]
+alwaysApply: false
+---
+- One ModuleScript, one responsibility. No god-modules.
+- PascalCase for services/modules, camelCase for variables/functions.
+- RemoteEvents/RemoteFunctions must type-check and range-check every argument
+  server-side before acting on it — assume every client is hostile.

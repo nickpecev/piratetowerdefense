@@ -1,0 +1,13 @@
+---
+description: Anti-exploit rules for networking, RNG, and the reward economy
+globs: ["src/server/**", "src/shared/Networking/**"]
+alwaysApply: true
+---
+- The client sends intent ("I clicked buy"); the server decides the outcome.
+  Never trust a client-reported hit, timer, amount, or purchase result.
+- ByteNetMax schemas check shape, not intent. Validate and range-check every
+  packet field on the server before acting on it.
+- Debounce/rate-limit every client-to-server packet per player.
+- All RNG for rewards resolves server-side.
+- Paid random items must read odds from one canonical table, which also backs
+  the odds-disclosure UI Roblox requires.

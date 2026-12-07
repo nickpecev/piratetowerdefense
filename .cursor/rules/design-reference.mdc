@@ -1,0 +1,8 @@
+---
+description: Points to the game design doc — load when implementing gameplay, economy, reward, or RNG-related features
+alwaysApply: false
+---
+
+Before implementing or modifying gameplay mechanics, economy values, or reward
+logic, read docs/GAME_DESIGN.md for the intended loop and tuning targets.
+Flag in your response if an implementation choice conflicts with it.
